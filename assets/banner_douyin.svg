@@ -1,0 +1,52 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Douyin SSL Pinning Bypass for Android">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#090D13"/>
+      <stop offset="1" stop-color="#0B1420"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 40) rotate(130) scale(440)">
+      <stop stop-color="#38BDF8" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="130" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#7DD3FC"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="17.5" stroke="#1E2A38"/>
+
+  <rect x="64" y="100" width="4" height="124" rx="2" fill="url(#accent)"/>
+
+  <text x="86" y="100" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" letter-spacing="4.5" font-weight="700" fill="#7DD3FC">ANDROID  ·  NO ROOT  ·  2026</text>
+
+  <text x="84" y="156" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="50" font-weight="800" fill="#FFFFFF">Douyin</text>
+  <text x="84" y="210" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="50" font-weight="800" fill="#38BDF8">SSL Pinning Bypass</text>
+
+  <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">
+    <rect x="86" y="240" width="150" height="32" rx="16" fill="#111A26" stroke="#223243"/>
+    <text x="106" y="261" fill="#D6E4F2">Pinning defeated</text>
+    <rect x="246" y="240" width="186" height="32" rx="16" fill="#111A26" stroke="#223243"/>
+    <text x="266" y="261" fill="#D6E4F2">x-argus / x-gorgon</text>
+    <rect x="442" y="240" width="124" height="32" rx="16" fill="#111A26" stroke="#223243"/>
+    <text x="462" y="261" fill="#D6E4F2">Cronet + libvcn</text>
+  </g>
+
+  <g transform="translate(748 64)">
+    <rect width="388" height="192" rx="12" fill="#0A1017" stroke="#1C2A38"/>
+    <circle cx="22" cy="24" r="5" fill="#FF5F56"/>
+    <circle cx="40" cy="24" r="5" fill="#FFBD2E"/>
+    <circle cx="58" cy="24" r="5" fill="#27C93F"/>
+    <text x="304" y="29" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#4A5A6C">reqable</text>
+    <line x1="0" y1="44" x2="388" y2="44" stroke="#17222E"/>
+    <text font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13.5" font-weight="500">
+      <tspan x="24" y="76" fill="#637486">POST /aweme/v1/user/</tspan>
+      <tspan x="24" y="102" fill="#3DDC84">200 OK</tspan>
+      <tspan x="24" y="134" fill="#7E8EA2">x-gorgon: </tspan><tspan fill="#38BDF8">8404f1c9e2a7</tspan>
+      <tspan x="24" y="158" fill="#7E8EA2">x-argus:  </tspan><tspan fill="#38BDF8">Cg0yMj...Ab==</tspan>
+      <tspan x="24" y="182" fill="#4A5A6C"># decrypted in cleartext</tspan>
+    </text>
+  </g>
+</svg>

@@ -104,9 +104,6 @@ Full visibility into ByteDance's private API surface:
 
 </div>
 
-> [!IMPORTANT]
-> Custom work is for apps **you own or are explicitly authorized to test**. I don't take work aimed at defeating another company's fraud, payment or hardware-attestation protections for unauthorized use.
-
 ---
 
 > [!NOTE]

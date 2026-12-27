@@ -19,7 +19,7 @@
 
 🔓 Pinning defeated&nbsp;&nbsp;·&nbsp;&nbsp;🧬 x-argus / x-gorgon&nbsp;&nbsp;·&nbsp;&nbsp;🎬 Video CDN&nbsp;&nbsp;·&nbsp;&nbsp;⚙️ 32-bit + 64-bit
 
-<img width="1131" height="650" alt="image" src="https://github.com/user-attachments/assets/cfcb6984-6db1-4d5c-b0b3-f996e6f66ff1" />
+<img width="1131" height="650" alt="Douyin Android SSL pinning bypass — HTTPS traffic intercepted in cleartext" src="https://github.com/user-attachments/assets/cfcb6984-6db1-4d5c-b0b3-f996e6f66ff1" />
 
 
 _Live capture — Douyin Android API intercepted in cleartext on a modern Android version._
